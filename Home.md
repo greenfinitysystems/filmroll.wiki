@@ -33,3 +33,24 @@ Filmroll is a good fit if you:
 - Want an open-source, lightweight desktop application that stays focused on archiving and review.
 
 Filmroll is for photographers who want control over their files, visibility into their camera's metadata, and a straightforward way to review their work — without adding another complicated system between them and their photographs.
+
+
+## What Filmroll Is — and Is Not
+
+Filmroll is intended for:
+
+- Image transfer
+- Photographic archiving
+- FUJIFILM metadata analysis
+- Fast browsing
+- Selection
+- Rating
+- Rejection
+- Comparison
+- Basic image inspection
+- RAW/JPEG review
+- Export to a dedicated RAW workflow
+
+Filmroll is **not** intended to replace a full RAW developer.
+
+Its RAW viewing mode is deliberately optimized for inspection and responsiveness rather than maximum-quality demosaicing and editing.
